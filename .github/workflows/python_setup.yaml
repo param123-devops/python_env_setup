@@ -20,8 +20,8 @@ jobs:
       - name: Python version verification
         run: |
           python --version
-          flake8 check
+          Flake8 check
           flake8 --version
-          pytest check
+          Pytest check
           pytest --version
         
