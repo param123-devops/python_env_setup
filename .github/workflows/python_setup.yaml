@@ -18,10 +18,13 @@ jobs:
           python -m pip install pytest flake8         
       
       - name: Python version verification
-        run: |
-          python --version
-          flake8 check
-          flake8 --version
-          Pytest check
-          pytest --version
+        run:  python --version
+
+      - name: Flake8 check
+        run:  flake8 --version
+
+      - name: Pytest check
+        run:  pytest --version
+        
+         
         
