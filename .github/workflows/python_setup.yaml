@@ -5,7 +5,7 @@ on:
     branches: [ "main" ]
 jobs:
   setup-and-verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:      
       - name: Python setup
